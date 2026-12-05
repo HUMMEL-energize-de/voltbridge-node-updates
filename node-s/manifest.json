@@ -1,0 +1,16 @@
+{
+  "schema": "voltbridge-update-manifest/1",
+  "id": "vorschau-dummy-s-1-411-v1",
+  "variant": "s",
+  "ring": 0,
+  "created": "2026-12-05T13:57:59Z",
+  "components": [
+    {
+      "type": "apt",
+      "package": "voltbridge-node",
+      "version": "1.411+v1",
+      "file": "voltbridge-node_1.411+v1_arm64.deb",
+      "sha256": "7f1133140ab4e3a8f6f9b567c4c671d0c6c13949b786bd1ae167680821faa22b"
+    }
+  ]
+}
