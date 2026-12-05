@@ -10,6 +10,15 @@ Signierte Update-Pakete für VOLTBRIDGE-Geräte (nur Manifeste und Pakete, kein 
 
 ## Changelog
 
+### NODE S 1.411+v5 – 05.12.2026 (`dummy-design-s-1-411-v5`)
+- Enthält v2 bis v4.
+- WLAN in der Einrichtung, Update-Upload, Sicherung und System in der neuen Oberfläche.
+- Einrichtung wird am Gerät abgeschlossen, IBN-Protokoll lädt echt, Klemmentest, Netzbetreiber, Fernzugriff, Passwortänderung, NTP, LAN/IP und Neustart sind an das Gerät angebunden (Befund #250).
+- Bezug: #247, #250 (voltbridge-node-os).
+
+### NODE S 1.411+v4 – 05.12.2026 (`dummy-design-s-1-411-v4`, nicht veröffentlicht)
+- Vollständige Ersteinrichtung im Dummy-Design.
+
 ### NODE S 1.411+v3 – 05.12.2026 (`dummy-design-s-1-411-v3`)
 - Enthält alle Änderungen aus 1.411+v2.
 - Echte Netzwerkprüfung statt Beispielwerten.
