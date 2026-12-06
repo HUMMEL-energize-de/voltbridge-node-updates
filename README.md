@@ -10,6 +10,16 @@ Signierte Update-Pakete für VOLTBRIDGE-Geräte (nur Manifeste und Pakete, kein 
 
 ## Changelog
 
+### NODE S 1.411+v15 und NODE M 1.412+v15 – 06.12.2026 (`dummy-design-s-1-411-v15`, `dummy-design-m-1-412-v15`)
+- Enthält alle Stände bis v13; v6 bis v13 wurden nur per Upload auf Testgeräten eingespielt, v14 ist ausgesetzt.
+- Befunde B1 bis B31 und S1 aus dem NODE-M-Test, gemeinsame Oberfläche für S und M; „Keine neue Version“ nicht mehr rot (#249).
+- Einrichtung: Neuladen springt nicht mehr an den Anfang, Fernzugriff-Schritt bei verbundenem NetBird (#250, #251).
+- Fernzugriffspasswort Pflicht vor „Einrichtung abschließen“; NODE M setzt das Fernzugriffspasswort von IP-Symcon selbst.
+- Gerätename nur noch in der NetBird-Konsole änderbar, das Gerät zeigt ihn an.
+- IBN-Protokoll für S und M im HUMMEL-Layout (Kopf mit Logo, Fuß mit Seitenzahl und Prüfsumme).
+- Sicherung auf den VOLTBRIDGE-Server, Teil B (#252).
+- Bezug: #253, #254 (voltbridge-node-os).
+
 ### NODE S 1.411+v5 – 05.12.2026 (`dummy-design-s-1-411-v5`)
 - Enthält v2 bis v4.
 - WLAN in der Einrichtung, Update-Upload, Sicherung und System in der neuen Oberfläche.

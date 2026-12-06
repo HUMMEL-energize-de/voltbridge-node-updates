@@ -1,16 +1,16 @@
 {
   "schema": "voltbridge-update-manifest/1",
-  "id": "dummy-design-s-1-411-v5",
+  "id": "dummy-design-s-1-411-v15",
   "variant": "s",
   "ring": 0,
-  "created": "2026-12-05T15:14:06Z",
+  "created": "2026-12-06T14:35:24Z",
   "components": [
     {
       "type": "apt",
       "package": "voltbridge-node",
-      "version": "1.411+v5",
-      "file": "voltbridge-node_1.411+v5_arm64.deb",
-      "sha256": "ba8e1e12dedbb4f2087147bbf6df7e61352ec6b9e511eb0c79037e57c6c66e81"
+      "version": "1.411+v15",
+      "file": "voltbridge-node_1.411+v15_arm64.deb",
+      "sha256": "a41ebdefea03b457d65366e7a1c418649731e2004490dc0c29ee7a18867bd74e"
     }
   ]
 }
