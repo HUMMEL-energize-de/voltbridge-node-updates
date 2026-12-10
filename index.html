@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Changelog VOLTBRIDGE NODE S und NODE M | VOLTBRIDGE</title>
+<meta name="description" content="Öffentlicher Changelog der VOLTBRIDGE-Geräte NODE S und NODE M: Versionen, Änderungen und freigegebene evcc-Versionen.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.ico">
+<link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Tokens wie die Geräteseite (voltbridge-node-os, www/css/voltbridge.css, Teil 1). Keine Schatten, keine Verläufe. */
+:root{
+  --vb-accent:#FC832B;--vb-on-accent:#1A1A1A;--vb-link:#A3500F;
+  --vb-bg:#F6F5F3;--vb-surface:#FFFFFF;--vb-subtle:#F1EFEB;
+  --vb-border:#E6E3DE;--vb-border-strong:#D3CEC7;
+  --vb-ink:#2B2B2B;--vb-ink-strong:#1A1A1A;--vb-muted:#5C5C5C;
+  --vb-head:#2E2E2E;--vb-head-ink:#E6E6E6;
+  --vb-good:#1E5E36;--vb-good-bg:#E3F2E8;--vb-tight:#7A4A00;--vb-tight-bg:#FFF1D6;
+  --vb-crit:#9B1C1C;--vb-crit-bg:#FCE8E6;--vb-note-bg:#FFF3E8;--vb-note-border:#F0C29A;
+  --vb-focus:#1A1A1A;
+  --vb-font:"Archivo","Segoe UI",system-ui,sans-serif;
+  --vb-mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  --r-card:14px;--r-pill:20px;--content:1120px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --vb-link:#FC832B;--vb-bg:#1F1F1F;--vb-surface:#2A2A2A;--vb-subtle:#333333;
+  --vb-border:#3D3D3D;--vb-border-strong:#4A4A4A;
+  --vb-ink:#E6E6E6;--vb-ink-strong:#F5F5F5;--vb-muted:#BDBDBD;--vb-head:#151515;
+  --vb-good:#8FD4A8;--vb-good-bg:#1D3A27;--vb-tight:#F2C76E;--vb-tight-bg:#3B2D10;
+  --vb-crit:#F2A19A;--vb-crit-bg:#45201D;--vb-note-bg:#3A2A1C;--vb-note-border:#7A4A26;
+  --vb-focus:#FC832B;color-scheme:dark;
+}}
+@font-face{font-family:"Archivo";font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;
+  src:url(assets/fonts/archivo-latin-ext-wdth-normal.woff2) format("woff2");
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Archivo";font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;
+  src:url(assets/fonts/archivo-latin-wdth-normal.woff2) format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:80px}
+body{margin:0;background:var(--vb-bg);color:var(--vb-ink);font:400 16px/1.55 var(--vb-font);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:var(--vb-font);font-stretch:125%;color:var(--vb-ink-strong);line-height:1.15;margin:0}
+a{color:var(--vb-link);text-underline-offset:2px}
+:focus-visible{outline:3px solid var(--vb-focus);outline-offset:2px;border-radius:4px}
+.wrap{max-width:var(--content);margin:0 auto;padding:0 16px}
+.num{font-variant-numeric:tabular-nums}
+
+/* Kopfband */
+.head{background:var(--vb-head);color:var(--vb-head-ink);position:sticky;top:0;z-index:10}
+.head .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.logo{display:block;height:40px;width:auto}
+.head nav{display:flex;gap:4px;flex-wrap:wrap}
+.head nav a{color:#F0F0F0;text-decoration:none;font-size:14px;font-weight:600;padding:8px 12px;border-radius:10px}
+.head nav a:hover{background:#3D3D3D}
+.head :focus-visible{outline-color:#FC832B}
+@media (min-width:760px){.logo{height:60px}.head .wrap{min-height:88px}}
+
+/* Einstieg */
+.hero{background:var(--vb-head);color:var(--vb-head-ink);padding:24px 0 40px;border-top:1px solid #3D3D3D}
+.eyebrow{font-stretch:125%;font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#FC832B;margin:0 0 8px}
+.hero h1{color:#FFFFFF;font-size:30px;font-weight:700}
+.hero p{max-width:62ch;margin:12px 0 0;color:#D6D6D6}
+@media (min-width:760px){.hero{padding:40px 0 56px}.hero h1{font-size:44px}}
+.bar{height:4px;background:var(--vb-accent)}
+
+/* Karten */
+main{padding:24px 0 48px}
+.card{background:var(--vb-surface);border:1px solid var(--vb-border);border-radius:var(--r-card);padding:20px}
+.note{background:var(--vb-note-bg);border:1px solid var(--vb-note-border);border-radius:var(--r-card);padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+.note p{margin:0}
+.note strong{color:var(--vb-ink-strong)}
+.grid-cur{display:grid;gap:12px;margin-top:20px;grid-template-columns:1fr}
+@media (min-width:640px){.grid-cur{grid-template-columns:1fr 1fr}}
+.cur{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit}
+.cur:hover{border-color:var(--vb-accent)}
+.cur .lbl{font-stretch:125%;font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--vb-muted)}
+.cur .ver{font-stretch:125%;font-weight:700;font-size:26px;color:var(--vb-ink-strong)}
+.cur .sub{font-size:14px;color:var(--vb-muted)}
+
+.layout{display:grid;gap:24px;margin-top:32px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:980px){.layout{grid-template-columns:minmax(0,1fr) 340px;align-items:start}.side{position:sticky;top:112px}}
+.sec-h{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.sec-h h2{font-size:22px;font-weight:600}
+
+/* Filter */
+.filter{display:inline-flex;background:var(--vb-subtle);border:1px solid var(--vb-border);border-radius:12px;padding:3px;gap:2px}
+.filter a{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border-radius:9px;text-decoration:none;color:var(--vb-ink);font-size:14px;font-weight:600}
+.filter a[aria-current="true"]{background:var(--vb-surface);color:var(--vb-ink-strong);outline:1px solid var(--vb-border-strong)}
+
+/* Zeitleiste */
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--vb-border-strong)}
+.tl>li{position:relative;padding-left:32px;margin-bottom:16px}
+.tl>li::before{content:"";position:absolute;left:0;top:22px;width:16px;height:16px;border-radius:50%;background:var(--vb-surface);border:3px solid var(--vb-border-strong)}
+.tl>li.neu::before{border-color:var(--vb-accent);background:var(--vb-accent)}
+.tl>li.leer{padding:16px 32px;color:var(--vb-muted)}
+.rel-h{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-bottom:6px}
+.rel time{font-size:14px;color:var(--vb-muted)}
+.rel h3{font-size:18px;font-weight:600;margin:2px 0 10px;flex-basis:100%}
+.rel ul{margin:0;padding-left:20px}
+.rel li+li{margin-top:4px}
+.rel .hand{margin:12px 0 0;font-size:14px;color:var(--vb-muted);border-top:1px solid var(--vb-border);padding-top:10px}
+.tag{display:inline-flex;align-items:center;gap:6px;font-family:var(--vb-mono);font-size:13px;padding:2px 8px;border-radius:6px;background:var(--vb-subtle);border:1px solid var(--vb-border);color:var(--vb-ink-strong);white-space:nowrap}
+.tag b{font-family:var(--vb-font);font-stretch:125%;font-size:11px;letter-spacing:.1em;color:var(--vb-muted)}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:var(--r-pill);font-size:12px;font-weight:600;line-height:1.3;white-space:nowrap}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.pill--good{color:var(--vb-good);background:var(--vb-good-bg)}
+.pill--tight{color:var(--vb-tight);background:var(--vb-tight-bg)}
+.pill--crit{color:var(--vb-crit);background:var(--vb-crit-bg)}
+
+/* evcc */
+.side h2{font-size:20px;font-weight:600;margin-bottom:6px}
+.side .intro{font-size:14px;color:var(--vb-muted);margin:0 0 4px}
+.ev-g{margin-top:16px}
+.ev-g h3{display:flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--vb-muted);font-weight:600;margin-bottom:4px}
+.ev{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;padding:10px 0;border-top:1px solid var(--vb-border);align-items:baseline}
+.ev .v{font-family:var(--vb-mono);font-weight:600;color:var(--vb-ink-strong);font-size:15px}
+.ev .t{grid-column:1/-1;font-size:14px}
+.ev .d{font-size:13px;color:var(--vb-muted);justify-self:end}
+
+/* Fuß */
+footer{border-top:1px solid var(--vb-border);padding:24px 0 40px;font-size:14px;color:var(--vb-muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer nav{display:flex;gap:16px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header class="head">
+  <div class="wrap">
+    <a href="https://voltbridge.de/" aria-label="VOLTBRIDGE – zur Startseite"><img class="logo" src="assets/img/voltbridge-logo-full-dark-crop.svg" alt="VOLTBRIDGE" width="311" height="60"></a>
+    <nav aria-label="Seitenbereiche"><a href="#versionen">Versionen</a><a href="#evcc">evcc</a></nav>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Updates &amp; Changelog</p>
+    <h1>Was ist neu bei VOLTBRIDGE NODE?</h1>
+    <p>Alle Versionen der Geräte VOLTBRIDGE NODE S und NODE M mit Datum und Änderungen, dazu die evcc-Versionen, die wir für NODE S freigegeben haben. Jedes Update ist signiert und wird vom Gerät vor der Installation geprüft.</p>
+  </div>
+</section>
+<div class="bar" aria-hidden="true"></div>
+
+<main>
+  <div class="wrap">
+    <div class="note" id="hinweis" hidden><span aria-hidden="true">ⓘ</span><p><strong>Pilotphase.</strong> <span id="hinweis-text"></span></p></div>
+
+    <div class="grid-cur">
+      <a class="card cur" href="#node-s"><span class="lbl">VOLTBRIDGE NODE S</span><span class="ver num" id="cur-s">–</span><span class="sub" id="cur-s-sub">aktuelle Version</span></a>
+      <a class="card cur" href="#node-m"><span class="lbl">VOLTBRIDGE NODE M</span><span class="ver num" id="cur-m">–</span><span class="sub" id="cur-m-sub">aktuelle Version</span></a>
+    </div>
+
+    <div class="layout">
+      <section id="versionen" aria-labelledby="h-versionen">
+        <div class="sec-h">
+          <h2 id="h-versionen">Versionen</h2>
+          <nav class="filter" aria-label="Nach Gerät filtern">
+            <a href="#versionen" data-f="alle">Alle</a><a href="#node-s" data-f="s">NODE S</a><a href="#node-m" data-f="m">NODE M</a>
+          </nav>
+        </div>
+        <span id="node-s"></span><span id="node-m"></span>
+        <ol class="tl" id="liste"><li class="leer">Changelog wird geladen …</li></ol>
+        <noscript><p>Für die Anzeige bitte JavaScript aktivieren. Rohdaten: <a href="changelog.json">changelog.json</a></p></noscript>
+      </section>
+
+      <aside class="side card" id="evcc" aria-labelledby="h-evcc">
+        <h2 id="h-evcc">evcc-Versionen</h2>
+        <p class="intro" id="evcc-intro"></p>
+        <div id="evcc-listen"></div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>VOLTBRIDGE ist eine Marke der HUMMEL energize e.K. · Stand <span id="stand" class="num">–</span></span>
+    <nav aria-label="Rechtliches"><a href="https://voltbridge.de/">voltbridge.de</a><a href="https://voltbridge.de/impressum/">Impressum</a><a href="https://voltbridge.de/datenschutz/">Datenschutz</a><a href="changelog.json">changelog.json</a></nav>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var NAMEN={s:"NODE S",m:"NODE M"};
+  function el(tag,attrs,kids){var e=document.createElement(tag);if(attrs)for(var k in attrs){if(k==="text")e.textContent=attrs[k];else e.setAttribute(k,attrs[k]);}(kids||[]).forEach(function(c){if(c)e.appendChild(c);});return e;}
+  function datum(iso){if(!iso)return"";var p=String(iso).slice(0,10).split("-");return p.length===3?(+p[2])+"."+(+p[1])+"."+p[0]:iso;}
+  function laden(url){return fetch(url,{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();});}
+
+  var daten=null;
+  function filterAus(){var h=location.hash;return h==="#node-s"?"s":h==="#node-m"?"m":"alle";}
+  function zeichnen(){
+    var f=filterAus(),liste=document.getElementById("liste");
+    document.querySelectorAll(".filter a").forEach(function(a){a.setAttribute("aria-current",a.dataset.f===f?"true":"false");});
+    liste.textContent="";
+    var vs=(daten.versionen||[]).filter(function(v){return f==="alle"||v.varianten[f];});
+    if(!vs.length){liste.appendChild(el("li",{class:"leer",text:"Keine Einträge."}));return;}
+    vs.forEach(function(v,i){
+      var kopf=el("div",{class:"rel-h"},[el("time",{datetime:v.datum,class:"num",text:datum(v.datum)})]);
+      Object.keys(v.varianten).forEach(function(k){if(f==="alle"||f===k)kopf.appendChild(el("span",{class:"tag"},[el("b",{text:NAMEN[k]||k.toUpperCase()}),document.createTextNode(v.varianten[k])]));});
+      if(i===0)kopf.appendChild(el("span",{class:"pill pill--good",text:"Aktuell"}));
+      kopf.appendChild(el("h3",{text:v.titel}));
+      var ul=el("ul");(v.aenderungen||[]).forEach(function(t){ul.appendChild(el("li",{text:t}));});
+      var karte=el("article",{class:"card rel"},[kopf,ul,v.handlung?el("p",{class:"hand",text:v.handlung}):null]);
+      liste.appendChild(el("li",{class:i===0?"neu":""},[karte]));
+    });
+  }
+  function evccZeichnen(e){
+    document.getElementById("evcc-intro").textContent=e.erklaerung||"";
+    var box=document.getElementById("evcc-listen");
+    [["freigegeben","Freigegeben","pill--good"],["in_pruefung","In Prüfung","pill--tight"],["nicht_freigegeben","Nicht mehr freigegeben","pill--crit"]].forEach(function(g){
+      var eintraege=e[g[0]]||[];if(!eintraege.length)return;
+      var sek=el("div",{class:"ev-g"},[el("h3",null,[el("span",{class:"pill "+g[2],text:g[1]})])]);
+      eintraege.forEach(function(x){
+        sek.appendChild(el("div",{class:"ev"},[
+          el("span",{class:"v",text:x.version}),
+          el("span",{class:"d num",text:x.seit?"seit "+datum(x.seit):""}),
+          x.text?el("span",{class:"t",text:x.text}):null]));
+      });
+      box.appendChild(sek);
+    });
+  }
+  function aktuell(k){
+    // Aktuelle Version direkt aus dem signierten Manifest, das auch die Geräte abrufen (keine Doppelpflege)
+    laden("node-"+k+"/manifest.json").then(function(m){
+      var c=(m.components||[])[0]||{};
+      document.getElementById("cur-"+k).textContent=c.version||"–";
+      document.getElementById("cur-"+k+"-sub").textContent="aktuelle Version · veröffentlicht am "+datum(m.created);
+    }).catch(function(){document.getElementById("cur-"+k+"-sub").textContent="Version derzeit nicht abrufbar";});
+  }
+  aktuell("s");aktuell("m");
+  laden("changelog.json").then(function(d){
+    daten=d;
+    document.getElementById("stand").textContent=datum(d.stand);
+    if(d.hinweis){document.getElementById("hinweis-text").textContent=d.hinweis.replace(/^Pilotphase:\s*/,"");document.getElementById("hinweis").hidden=false;}
+    evccZeichnen(d.evcc||{});zeichnen();
+    window.addEventListener("hashchange",zeichnen);
+  }).catch(function(){var l=document.getElementById("liste");l.textContent="";l.appendChild(el("li",{class:"leer",text:"Der Changelog konnte nicht geladen werden."}));});
+})();
+</script>
+</body>
+</html>
