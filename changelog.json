@@ -1,0 +1,73 @@
+{
+  "schema": "voltbridge-changelog/1",
+  "stand": "2026-12-10",
+  "hinweis": "Pilotphase: Die Update-Pakete auf dieser Seite sind derzeit nur für Testgeräte freigegeben, noch nicht für Kundenanlagen.",
+  "evcc": {
+    "erklaerung": "VOLTBRIDGE NODE S nutzt evcc für das Laden und das Energiemanagement. Wir geben jede evcc-Version erst nach eigener Prüfung frei; das Gerät installiert nur freigegebene Versionen.",
+    "freigegeben": [
+      { "version": "0.319.1", "seit": "2026-11-17", "text": "Aktuelle Version im Geräte-Image NODE S." },
+      { "version": "0.319.0", "seit": "2026-11-17", "text": "Freigegeben, Rückfallversion." }
+    ],
+    "in_pruefung": [
+      { "version": "0.320.0", "text": "Wird mit dem nächsten Paket für NODE S geprüft. Bis dahin nicht installieren." }
+    ],
+    "nicht_freigegeben": [
+      { "version": "0.318.x", "seit": "2026-11-17", "text": "Abgelöst durch 0.319. Bitte auf eine freigegebene Version aktualisieren." }
+    ]
+  },
+  "versionen": [
+    {
+      "datum": "2026-12-06",
+      "varianten": { "s": "1.411+v15", "m": "1.412+v15" },
+      "titel": "Gemeinsame Oberfläche für NODE S und NODE M",
+      "aenderungen": [
+        "NODE S und NODE M haben jetzt dieselbe, überarbeitete Geräteoberfläche.",
+        "Die Meldung „Keine neue Version“ erscheint nicht mehr als Fehler.",
+        "Einrichtung: Neu laden springt nicht mehr an den Anfang; der Schritt Fernzugriff erkennt eine bestehende Verbindung.",
+        "Vor dem Abschluss der Einrichtung muss ein Fernzugriffspasswort gesetzt werden. NODE M übernimmt es auch für IP-Symcon.",
+        "Der Gerätename wird zentral im Fernzugriff verwaltet und am Gerät angezeigt.",
+        "Neues Inbetriebnahmeprotokoll für NODE S und NODE M mit Logo, Seitenzahl und Prüfsumme.",
+        "Sicherung auf den VOLTBRIDGE-Server."
+      ],
+      "handlung": "Enthält alle Änderungen bis Version 13. Version 14 wurde nicht veröffentlicht."
+    },
+    {
+      "datum": "2026-12-05",
+      "varianten": { "s": "1.411+v5" },
+      "titel": "Neue Oberfläche für Einrichtung, Sicherung und System",
+      "aenderungen": [
+        "WLAN-Einrichtung, Update-Upload, Sicherung und Systemeinstellungen in der neuen Oberfläche.",
+        "Die Einrichtung wird direkt am Gerät abgeschlossen.",
+        "Inbetriebnahmeprotokoll, Klemmentest, Netzbetreiber, Fernzugriff, Passwortänderung, Zeitserver, Netzwerk und Neustart sind an das Gerät angebunden."
+      ],
+      "handlung": "Enthält die Versionen 2 bis 4."
+    },
+    {
+      "datum": "2026-12-05",
+      "varianten": { "s": "1.411+v3" },
+      "titel": "Echte Gerätewerte in der Übersicht",
+      "aenderungen": [
+        "Die Netzwerkprüfung testet die echte Verbindung statt Beispielwerte anzuzeigen.",
+        "Die Übersicht zeigt die Werte aus dem Gerät.",
+        "Neuer Knopf „evcc aktualisieren“ (nur freigegebene Versionen)."
+      ]
+    },
+    {
+      "datum": "2026-12-05",
+      "varianten": { "m": "1.412+v1" },
+      "titel": "Vorschau der neuen Geräteseite",
+      "aenderungen": [
+        "Vorschau der neuen Geräteseite unter /vorschau mit Beispielwerten. Die bisherige Geräteseite bleibt unverändert."
+      ]
+    },
+    {
+      "datum": "2026-12-05",
+      "varianten": { "s": "1.411+v1" },
+      "titel": "Vorschau der neuen Geräteseite",
+      "aenderungen": [
+        "Vorschau der neuen Geräteseite unter /vorschau mit Beispielwerten. Die bisherige Geräteseite bleibt unverändert."
+      ],
+      "handlung": "Ersetzt durch 1.411+v3."
+    }
+  ]
+}
