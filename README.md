@@ -6,7 +6,7 @@ Signierte Update-Pakete für VOLTBRIDGE-Geräte (nur Manifeste und Pakete, kein 
 - Darin `manifest.json`, `manifest.json.minisig` und die im Manifest genannte `.deb`.
 - Signiert offline mit dem Update-Schlüssel **D5F02B3E9C7AC491** (minisign). Das Gerät prüft Signatur und SHA-256 vor jeder Installation, sichert vorher und stellt bei Fehlern den alten Stand wieder her.
 - Abruf am Gerät nur über „Jetzt nach Updates suchen“ auf der Geräteseite (automatischer Abruf aus, `UPDATE_AUTO=off`).
-- **Nur für Testgeräte** (Klick-Dummy-Stände), nicht für Kundenanlagen.
+- Seit 21.12.2026 Pilotversion 0.9.0 (NODE S r494 mit evcc 0.321.1, NODE M r498 mit Modulpaket). Ältere `.deb` bleiben liegen.
 
 ## Changelog (öffentlich)
 

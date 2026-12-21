@@ -1,16 +1,22 @@
 {
   "schema": "voltbridge-update-manifest/1",
-  "id": "dummy-design-s-1-411-v15",
+  "id": "node-s-1-0-9-0-r494-evcc-0-321-1",
   "variant": "s",
   "ring": 0,
-  "created": "2026-12-06T14:35:24Z",
+  "created": "2026-12-21T09:02:08Z",
   "components": [
     {
       "type": "apt",
       "package": "voltbridge-node",
-      "version": "1.411+v15",
-      "file": "voltbridge-node_1.411+v15_arm64.deb",
-      "sha256": "a41ebdefea03b457d65366e7a1c418649731e2004490dc0c29ee7a18867bd74e"
+      "version": "1:0.9.0+r494",
+      "file": "voltbridge-node_0.9.0+r494_arm64.deb",
+      "sha256": "1041b283d449215e4767e7896e2516efdeb3dd88ed3ffbd87d4318f52fa63d17"
+    },
+    {
+      "type": "apt",
+      "package": "evcc",
+      "version": "0.321.1",
+      "pin": "0.321.*"
     }
   ]
 }

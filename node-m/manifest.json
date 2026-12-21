@@ -1,16 +1,23 @@
 {
   "schema": "voltbridge-update-manifest/1",
-  "id": "dummy-design-m-1-412-v15",
+  "id": "node-m-1-0-9-0-r498",
   "variant": "m",
   "ring": 0,
-  "created": "2026-12-06T14:35:24Z",
+  "created": "2026-12-21T09:02:08Z",
   "components": [
     {
       "type": "apt",
       "package": "voltbridge-node",
-      "version": "1.412+v15",
-      "file": "voltbridge-node_1.412+v15_arm64.deb",
-      "sha256": "23b29b19af34035bda7cf7ca253c66fb6bc80c755792c8837aff537319d0034b"
+      "version": "1:0.9.0+r498",
+      "file": "voltbridge-node_0.9.0+r498_arm64.deb",
+      "sha256": "1d6a3ca744c878cbbaeb66ef44bc7db51147359688f270e309ee57c0483eb70f"
+    },
+    {
+      "type": "apt",
+      "package": "voltbridge-symcon-module",
+      "version": "0.2.0+b1",
+      "file": "voltbridge-symcon-module_0.2.0+b1_all.deb",
+      "sha256": "cee0ccabcb54d4ff875f19fe49fae4a6965120f9dd425f33c00f6060bf1cc197"
     }
   ]
 }

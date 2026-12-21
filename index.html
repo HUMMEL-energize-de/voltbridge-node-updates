@@ -224,8 +224,9 @@ footer nav{display:flex;gap:16px;flex-wrap:wrap}
   function aktuell(k){
     // Aktuelle Version direkt aus dem signierten Manifest, das auch die Geräte abrufen (keine Doppelpflege)
     laden("node-"+k+"/manifest.json").then(function(m){
-      var c=(m.components||[])[0]||{};
-      document.getElementById("cur-"+k).textContent=c.version||"–";
+      // Sichtbar ist nur die VOLTBRIDGE-Version (0.9.0): ohne Epoche „1:“ und ohne Build-Info „+r…“
+      var c=(m.components||[]).filter(function(x){return x.package==="voltbridge-node";})[0]||(m.components||[])[0]||{};
+      document.getElementById("cur-"+k).textContent=c.version?String(c.version).replace(/^\d+:/,"").replace(/\+r\d+$/,""):"–";
       document.getElementById("cur-"+k+"-sub").textContent="aktuelle Version · veröffentlicht am "+datum(m.created);
     }).catch(function(){document.getElementById("cur-"+k+"-sub").textContent="Version derzeit nicht abrufbar";});
   }
