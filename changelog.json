@@ -1,24 +1,62 @@
 {
   "schema": "voltbridge-changelog/1",
-  "stand": "2026-12-10",
-  "hinweis": "Pilotphase: Die Update-Pakete auf dieser Seite sind derzeit nur für Testgeräte freigegeben, noch nicht für Kundenanlagen.",
+  "stand": "2026-12-21",
+  "hinweis": "Pilotphase: Version 0.9.0 ist die Pilotversion für die ersten Anlagen. Updates installieren Sie über „Jetzt nach Updates suchen“ auf der Geräteseite.",
   "evcc": {
     "erklaerung": "VOLTBRIDGE NODE S nutzt evcc für das Laden und das Energiemanagement. Wir geben jede evcc-Version erst nach eigener Prüfung frei; das Gerät installiert nur freigegebene Versionen.",
     "freigegeben": [
-      { "version": "0.319.1", "seit": "2026-11-17", "text": "Aktuelle Version im Geräte-Image NODE S." },
-      { "version": "0.319.0", "seit": "2026-11-17", "text": "Freigegeben, Rückfallversion." }
+      {
+        "version": "0.321.1",
+        "seit": "2026-12-21",
+        "text": "Aktuelle Version für NODE S. Kommt mit dem Update 0.9.0 über die Update-Suche."
+      },
+      {
+        "version": "0.319.1",
+        "seit": "2026-11-17",
+        "text": "Version im Geräte-Image 0.9.0. Bitte auf 0.321.1 aktualisieren."
+      }
     ],
-    "in_pruefung": [
-      { "version": "0.320.0", "text": "Wird mit dem nächsten Paket für NODE S geprüft. Bis dahin nicht installieren." }
-    ],
+    "in_pruefung": [],
     "nicht_freigegeben": [
-      { "version": "0.318.x", "seit": "2026-11-17", "text": "Abgelöst durch 0.319. Bitte auf eine freigegebene Version aktualisieren." }
+      {
+        "version": "0.320.0, 0.321.0",
+        "seit": "2026-12-21",
+        "text": "Übersprungen, direkt 0.321.1 verwenden."
+      },
+      {
+        "version": "0.319.0",
+        "seit": "2026-12-21",
+        "text": "Abgelöst durch 0.321.1."
+      },
+      {
+        "version": "0.318.x",
+        "seit": "2026-11-17",
+        "text": "Abgelöst. Bitte auf eine freigegebene Version aktualisieren."
+      }
     ]
   },
   "versionen": [
     {
+      "datum": "2026-12-21",
+      "varianten": {
+        "s": "0.9.0",
+        "m": "0.9.0"
+      },
+      "titel": "Pilotversion 0.9.0",
+      "aenderungen": [
+        "Erste Version für Pilotanlagen. NODE S und NODE M tragen ab jetzt dieselbe Versionsnummer.",
+        "NODE S: evcc 0.321.1. Die VOLTBRIDGE-Software bleibt dabei unverändert.",
+        "Das Gerät meldet sich nach der Einrichtung selbst am VOLTBRIDGE-Server an und sichert seine Einstellungen dorthin.",
+        "Viele Korrekturen aus den Werkstatttests."
+      ],
+      "handlung": "Enthält alle Änderungen seit Version 15. Die Zwischenstände 16 bis 18 wurden nicht einzeln veröffentlicht."
+    },
+    {
       "datum": "2026-12-06",
-      "varianten": { "s": "1.411+v15", "m": "1.412+v15" },
+      "varianten": {
+        "s": "1.411+v15",
+        "m": "1.412+v15"
+      },
       "titel": "Gemeinsame Oberfläche für NODE S und NODE M",
       "aenderungen": [
         "NODE S und NODE M haben jetzt dieselbe, überarbeitete Geräteoberfläche.",
@@ -33,7 +71,9 @@
     },
     {
       "datum": "2026-12-05",
-      "varianten": { "s": "1.411+v5" },
+      "varianten": {
+        "s": "1.411+v5"
+      },
       "titel": "Neue Oberfläche für Einrichtung, Sicherung und System",
       "aenderungen": [
         "WLAN-Einrichtung, Update-Upload, Sicherung und Systemeinstellungen in der neuen Oberfläche.",
@@ -44,7 +84,9 @@
     },
     {
       "datum": "2026-12-05",
-      "varianten": { "s": "1.411+v3" },
+      "varianten": {
+        "s": "1.411+v3"
+      },
       "titel": "Echte Gerätewerte in der Übersicht",
       "aenderungen": [
         "Die Netzwerkprüfung testet die echte Verbindung statt Beispielwerte anzuzeigen.",
@@ -54,7 +96,9 @@
     },
     {
       "datum": "2026-12-05",
-      "varianten": { "m": "1.412+v1" },
+      "varianten": {
+        "m": "1.412+v1"
+      },
       "titel": "Vorschau der neuen Geräteseite",
       "aenderungen": [
         "Vorschau der neuen Geräteseite unter /vorschau mit Beispielwerten. Die bisherige Geräteseite bleibt unverändert."
@@ -62,7 +106,9 @@
     },
     {
       "datum": "2026-12-05",
-      "varianten": { "s": "1.411+v1" },
+      "varianten": {
+        "s": "1.411+v1"
+      },
       "titel": "Vorschau der neuen Geräteseite",
       "aenderungen": [
         "Vorschau der neuen Geräteseite unter /vorschau mit Beispielwerten. Die bisherige Geräteseite bleibt unverändert."
