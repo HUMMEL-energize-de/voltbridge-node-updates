@@ -144,7 +144,7 @@ footer nav{display:flex;gap:16px;flex-wrap:wrap}
 
 <main>
   <div class="wrap">
-    <div class="note" id="hinweis" hidden><span aria-hidden="true">ⓘ</span><p><strong>Pilotphase.</strong> <span id="hinweis-text"></span></p></div>
+    <div class="note" id="hinweis" hidden><span aria-hidden="true">ⓘ</span><p><span id="hinweis-text"></span></p></div>
 
     <div class="grid-cur">
       <a class="card cur" href="#node-s"><span class="lbl">VOLTBRIDGE NODE S</span><span class="ver num" id="cur-s">–</span><span class="sub" id="cur-s-sub">aktuelle Version</span></a>
@@ -234,7 +234,7 @@ footer nav{display:flex;gap:16px;flex-wrap:wrap}
   laden("changelog.json").then(function(d){
     daten=d;
     document.getElementById("stand").textContent=datum(d.stand);
-    if(d.hinweis){document.getElementById("hinweis-text").textContent=d.hinweis.replace(/^Pilotphase:\s*/,"");document.getElementById("hinweis").hidden=false;}
+    if(d.hinweis){document.getElementById("hinweis-text").textContent=d.hinweis;document.getElementById("hinweis").hidden=false;}
     evccZeichnen(d.evcc||{});zeichnen();
     window.addEventListener("hashchange",zeichnen);
   }).catch(function(){var l=document.getElementById("liste");l.textContent="";l.appendChild(el("li",{class:"leer",text:"Der Changelog konnte nicht geladen werden."}));});
