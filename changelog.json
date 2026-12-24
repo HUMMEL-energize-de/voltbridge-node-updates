@@ -1,6 +1,6 @@
 {
   "schema": "voltbridge-changelog/1",
-  "stand": "2026-12-21",
+  "stand": "2026-12-24",
   "hinweis": "Pilotphase: Version 0.9.0 ist die Pilotversion für die ersten Anlagen. Updates installieren Sie über „Jetzt nach Updates suchen“ auf der Geräteseite.",
   "evcc": {
     "erklaerung": "VOLTBRIDGE NODE S nutzt evcc für das Laden und das Energiemanagement. Wir geben jede evcc-Version erst nach eigener Prüfung frei; das Gerät installiert nur freigegebene Versionen.",
@@ -36,6 +36,37 @@
     ]
   },
   "versionen": [
+    {
+      "datum": "2026-12-24",
+      "varianten": { "s": "1:0.9.2+r510", "m": "1:0.9.2+r512" },
+      "titel": "Version 0.9.2",
+      "aenderungen": [
+        "Neue Geräteseite für alle Funktionen, die bisherige klassische Seite entfällt. Fernzugriff, Einrichtungs-WLAN, Netzwerk und Abschluss der Einrichtung finden Sie jetzt dort.",
+        "Das WLAN für die Einrichtung heißt jetzt „Einrichtungs-WLAN“. Beim Wechsel ins Heimnetz zeigt die Seite die neue Adresse mit QR-Code.",
+        "Anlagenbezeichnung und Ort lassen sich am Gerät eintragen.",
+        "Bei aktivem Fernzugriff ist die Geräteseite ab Werk auch im Heimnetz erreichbar, mit anklickbarem Link.",
+        "Sichereres Update: Antwortet die Geräteseite nach einem Update nicht, kehrt das Gerät automatisch zur vorherigen Version zurück. Ein abgebrochenes Update hinterlässt keinen halben Stand.",
+        "Die Wiederherstellung einer Sicherung lässt sich nicht mehr durch einen Abbruch beschädigen.",
+        "evcc bleibt auf 0.321.1. „In evcc übernehmen“ bei der Steuerbox meldet erst Erfolg, wenn die Steuerbox antwortet, sonst bleibt die bisherige Steuerung aktiv.",
+        "Die Prüfung mit der evcc-App bei der Inbetriebnahme läuft automatisch.",
+        "Namen von Ladepunkten, PV-Anlage und Speicher erscheinen auch im VOLTBRIDGE-Portal.",
+        "Der Rückfall läuft auch dann zu Ende, wenn sich die Sicherung nicht einspielen lässt.",
+        "Die leere Sicherung beim ersten Update lässt sich einspielen.",
+        "Ein Gerät ohne Einrichtung bleibt nach dem ersten Kennwort im Einrichtungsassistenten.",
+        "Auch bei einem Stromausfall während eines Updates kehrt das Gerät zuverlässig zur vorherigen Version zurück. Update und Neustart lassen sich danach sofort wieder starten.",
+        "Ist eine Sicherung vollständig eingespielt und startet nur die Anwendung danach nicht sauber, meldet die Geräteseite „eingespielt“ mit Hinweis statt „fehlgeschlagen“.",
+        "Das heruntergeladene Inbetriebnahmeprotokoll trägt Anlagenbezeichnung, Datum und Uhrzeit im Dateinamen.",
+        "Die Geräteseite zeigt die Versionsnummer ohne Zusatz.",
+        "Das Gerät prüft die Einrichtung nach dem Abschluss selbst im Hintergrund, auch nach jedem Neustart von evcc. Auf der Geräteseite erscheinen nur noch gefundene Fehler als Aufgabe.",
+        "Das Inbetriebnahmeprotokoll ist vollständig: Einrichtung in evcc je Gerät ohne Zugangsdaten, Fernzugriff, Netzwerk und Messwerte, jeweils mit Zeitpunkt. Netzbetreiber, Zählernummer, MaLo und MeLo fragt es nicht mehr ab.",
+        "Der Techniker schließt das Inbetriebnahmeprotokoll mit seiner Unterschrift am Gerät ab. Die abgeschlossene Fassung bleibt als eigene Datei erhalten.",
+        "Ein gewollter Neustart von evcc, etwa aus der evcc-Oberfläche, löst keine Störmeldung mehr aus.",
+        "Die tägliche Sicherung läuft, ohne evcc anzuhalten.",
+        "Das Gerät übermittelt auch Zusatzverbraucher, weitere Zähler, Zählerstände und das Lastmanagement an das VOLTBRIDGE-Portal.",
+        "Ein gewollter Neustart von Symcon löst keine Störmeldung mehr aus."
+      ],
+      "handlung": "Bitte über „Jetzt nach Updates suchen“ installieren. Das Gerät startet dabei kurz neu; die Einstellungen bleiben erhalten."
+    },
     {
       "datum": "2026-12-21",
       "varianten": {
