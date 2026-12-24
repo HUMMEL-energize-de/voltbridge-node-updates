@@ -1,7 +1,6 @@
 {
   "schema": "voltbridge-changelog/1",
   "stand": "2026-12-24",
-  "hinweis": "Pilotphase: Version 0.9.0 ist die Pilotversion für die ersten Anlagen. Updates installieren Sie über „Jetzt nach Updates suchen“ auf der Geräteseite.",
   "evcc": {
     "erklaerung": "VOLTBRIDGE NODE S nutzt evcc für das Laden und das Energiemanagement. Wir geben jede evcc-Version erst nach eigener Prüfung frei; das Gerät installiert nur freigegebene Versionen.",
     "freigegeben": [
