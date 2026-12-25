@@ -1,6 +1,6 @@
 {
   "schema": "voltbridge-changelog/1",
-  "stand": "2026-12-24",
+  "stand": "2026-12-25",
   "evcc": {
     "erklaerung": "VOLTBRIDGE NODE S nutzt evcc für das Laden und das Energiemanagement. Wir geben jede evcc-Version erst nach eigener Prüfung frei; das Gerät installiert nur freigegebene Versionen.",
     "freigegeben": [
@@ -35,6 +35,26 @@
     ]
   },
   "versionen": [
+    {
+      "datum": "2026-12-25",
+      "varianten": { "s": "1:0.9.3+r516" },
+      "titel": "Version 0.9.3",
+      "aenderungen": [
+        "Nach einem Update zeigt die Geräteseite sofort die neue Version, und heruntergeladene Update-Dateien werden aufgeräumt.",
+        "Die Seite „Software-Update“ ist aufgeräumt. Vor jedem Update steht der Hinweis, dass das Gerät bei einer fehlgeschlagenen Prüfung die vorherige Version wiederherstellt.",
+        "Die Geräteseite spricht durchgehend vom „Fernzugriff“.",
+        "Der Systemzustand zeigt den belegten Arbeitsspeicher in Prozent.",
+        "Die Anlage hat eigene Felder für Projektnummer, Name, Straße, PLZ und Ort. Bisherige Einträge werden beim Update übernommen.",
+        "Geräte im Kundennetz: bis zu 255 Einträge. Die Bezeichnung lässt sich per Stift ändern, ohne dass die Verbindung abreißt.",
+        "Wurde ein Update hart abgebrochen und startet das Gerät erst nach mehr als 7 Tagen wieder, sperrt es das Update mit Meldung, statt eine alte Sicherung einzuspielen.",
+        "Der Funktionstest nach einem Update zeigt veraltete Ergebnisse gelb als „offen, neu prüfen“. Die Messung von F6 lässt sich abbrechen, ohne das letzte Ergebnis zu überschreiben.",
+        "Das Inbetriebnahmeprotokoll lässt sich vorab als Vorschau ansehen.",
+        "60-%-Grenze (§ 9 EEG): Die Einspeisung begrenzt der Wechselrichter dynamisch am Netzanschlusspunkt. Der Techniker bestätigt die Einstellung in der Inbetriebnahme, und das Gerät meldet Überschreitungen auf der Seite Netzbetreiber.",
+        "Die evcc-Daten werden zusätzlich einzeln gesichert und lassen sich mit dem Kunden-Passwort als evcc-Sicherung herunterladen.",
+        "Ein nicht erreichbarer Ladepunkt wird als Störung gemeldet. Ein Heizstab zählt als Verbraucher."
+      ],
+      "handlung": "Bitte über „Jetzt nach Updates suchen“ installieren. Das Gerät startet dabei kurz neu; die Einstellungen bleiben erhalten."
+    },
     {
       "datum": "2026-12-24",
       "varianten": { "s": "1:0.9.2+r510", "m": "1:0.9.2+r512" },
