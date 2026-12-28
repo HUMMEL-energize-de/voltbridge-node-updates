@@ -37,6 +37,31 @@
   "versionen": [
     {
       "datum": "2026-12-28",
+      "varianten": { "s": "1:0.9.5+r524" },
+      "titel": "Version 0.9.5",
+      "aenderungen": [
+        "Fernzugriff: Der Schalter wirkt sofort. Vor dem Ausschalten fragt das Gerät immer nach, weil es danach nur noch vor Ort wieder eingeschaltet werden kann.",
+        "KNX-Schnittstellen laufen jetzt über „Geräte im Kundennetz“. Eine eingetragene KNX-Adresse übernimmt das Update automatisch.",
+        "Die Firewall leitet nichts mehr direkt ins Kundennetz weiter, nur noch über die Einträge in „Geräte im Kundennetz“.",
+        "Geräte im Kundennetz lassen sich nachträglich bearbeiten (Bezeichnung, IP-Adresse, Port, TCP/UDP); der Link für den Support bleibt gleich.",
+        "Geräte im Kundennetz: Die Suche steht oben, gefundene Geräte lassen sich mit einem Plus direkt hinzufügen.",
+        "Meldungen, die sich von selbst erledigt haben, verschwinden aus der Übersicht und stehen im Systemprotokoll.",
+        "Bei der Ersteinrichtung erscheint „Keine Sicherung möglich“ nicht mehr kurz vor der Anmeldung am VOLTBRIDGE Server.",
+        "Das Ladesymbol bei „Suche nach Updates …“ ist wieder ein drehender Kreis.",
+        "Seite Inbetriebnahme aufgeräumt: am Laptop zweispaltig, IBN-Protokoll nur einmal mit Stand, Fehler direkt an der Kachel.",
+        "Aufklappbare Bereiche (z. B. „Erweitert“) zeigen einen Pfeil.",
+        "Seiten Hilfe, System und Protokolle vereinheitlicht: Modell mit Typ, Seriennummer als eigene Zeile, Symbole einheitlich.",
+        "Sicherung einspielen nennt den USB-Stick nur, wenn einer steckt.",
+        "evcc-Diagramme durchgehend in VOLTBRIDGE-Farben; die evcc-Kopfzeile ist niedriger und schneidet den Anlagennamen nicht mehr ab.",
+        "Netzbetreiber-Assistent: Angaben zu einem Verbraucher bleiben stehen, bis er hinzugefügt ist; „Weiter“ weist auf einen nicht hinzugefügten Verbraucher hin.",
+        "Funktionstest nennt die Zeit des Fehlers; F5 heißt nach dem Gerät (Wallbox, Heizgerät).",
+        "IBN-Protokoll bleibt „abgeschlossen“, solange sich nichts geändert hat, sonst steht der Grund dabei; weitere kleine Korrekturen im Protokoll.",
+        "Steuerprotokoll: „1 weiterer Eintrag“ statt fester Mehrzahl."
+      ],
+      "handlung": "Bitte über „Jetzt nach Updates suchen“ installieren. Das Gerät startet dabei kurz neu; die Einstellungen bleiben erhalten."
+    },
+    {
+      "datum": "2026-12-28",
       "varianten": { "s": "1:0.9.4+r520", "m": "1:0.9.4+r523" },
       "titel": "Version 0.9.4",
       "aenderungen": [
