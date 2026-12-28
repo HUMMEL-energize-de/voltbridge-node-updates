@@ -37,7 +37,7 @@
   "versionen": [
     {
       "datum": "2026-12-28",
-      "varianten": { "s": "1:0.9.5+r524" },
+      "varianten": { "s": "1:0.9.5+r524", "m": "1:0.9.5+r526" },
       "titel": "Version 0.9.5",
       "aenderungen": [
         "Fernzugriff: Der Schalter wirkt sofort. Vor dem Ausschalten fragt das Gerät immer nach, weil es danach nur noch vor Ort wieder eingeschaltet werden kann.",
