@@ -1,6 +1,6 @@
 {
   "schema": "voltbridge-changelog/1",
-  "stand": "2026-12-25",
+  "stand": "2026-12-28",
   "evcc": {
     "erklaerung": "VOLTBRIDGE NODE S nutzt evcc für das Laden und das Energiemanagement. Wir geben jede evcc-Version erst nach eigener Prüfung frei; das Gerät installiert nur freigegebene Versionen.",
     "freigegeben": [
@@ -35,6 +35,37 @@
     ]
   },
   "versionen": [
+    {
+      "datum": "2026-12-28",
+      "varianten": { "s": "1:0.9.4+r520" },
+      "titel": "Version 0.9.4",
+      "aenderungen": [
+        "Sicherungen auf den USB-Stick gelten bei einem Schreib- oder Prüffehler nicht mehr als erfolgreich; ältere Stände bleiben dann erhalten.",
+        "Liegt seit 3 Tagen keine Sicherung außerhalb des Geräts vor, erscheint eine Meldung.",
+        "„Jetzt sichern“ läuft weiter, auch wenn die Geräteseite neu startet.",
+        "Beim Einspielen einer Sicherung werden Einstellungen älterer Versionen angepasst; §14a-Protokolle früherer Geräte bleiben erhalten.",
+        "Der Werkszustand startet nicht während einer laufenden Sicherung.",
+        "Die Geräteseite startet auch ohne Datenbereich und nennt die Ursache.",
+        "Ist die Uhrzeit 30 Minuten nach dem Start nicht gestellt, erscheint eine Meldung.",
+        "Lässt sich die Firewall nicht laden, gilt ein sicheres Mindest-Regelwerk.",
+        "Ein gestörter Fernzugriff wird automatisch neu gestartet.",
+        "Eine feste IP-Adresse wird zurückgenommen, wenn das Gateway danach nicht erreichbar ist.",
+        "Die Übertragung an den VOLTBRIDGE Server ist robuster.",
+        "§14a-Steuerprotokoll: eine Zeile je Zeitraum mit Leistungswerten und „Eingehalten“, Leistungswerte als CSV; das Protokoll wird im VOLTBRIDGE Monitor gesichert.",
+        "Die §14a-Begrenzung greift auch bei vollem Datenträger; Lücken stehen im Steuerprotokoll.",
+        "Fällt evcc aus, sagt die Meldung, dass Signale der Steuerbox in dieser Zeit nicht umgesetzt wurden; evcc startet nach einem Absturz selbst neu.",
+        "Das Update-Fenster schließt nach dem Neustart des Geräts und zeigt die Anmeldung.",
+        "Ohne USB-Stick erscheint keine Stick-Zeile mehr; „Keine Sicherung möglich“ nur, wenn weder Stick noch VOLTBRIDGE Server erreichbar sind; die Kachel zeigt die jüngste Sicherung, auch vor einem Update.",
+        "Während eines Updates läuft kein Funktionstest im Hintergrund; danach wird einmal neu geprüft.",
+        "Ein fehlendes Einspeiselimit setzt das Update ohne evcc-Neustart, sonst zeigt die Seite Netzbetreiber einen Hinweis mit „Umstellen“.",
+        "IBN-Protokoll übersichtlicher: Ergebnis oben, Tabellen mit Namen statt Kennungen, saubere Umbrüche.",
+        "evcc erscheint im VOLTBRIDGE-Look (Schrift, Farben, Logo), wirksam nach dem nächsten Neustart des Geräts.",
+        "Die Geräteseite ist aufgeräumt: Erklärungen stehen hinter einem „i“, die Seiten sind kürzer, „Geräte im Kundennetz“ hat einen eigenen Menüpunkt, und es gibt den Download „Alles für den Support“.",
+        "Geräte im Kundennetz lassen sich auch über UDP einrichten, z. B. eine KNX-Schnittstelle für die ETS.",
+        "Neu: Geräte im Kundennetz suchen – auf Knopfdruck, nur im eigenen Netz, ohne Speicherung."
+      ],
+      "handlung": "Bitte über „Jetzt nach Updates suchen“ installieren. Das Gerät startet dabei kurz neu; die Einstellungen bleiben erhalten."
+    },
     {
       "datum": "2026-12-25",
       "varianten": { "s": "1:0.9.3+r516" },
