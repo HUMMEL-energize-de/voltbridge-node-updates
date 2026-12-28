@@ -37,7 +37,7 @@
   "versionen": [
     {
       "datum": "2026-12-28",
-      "varianten": { "s": "1:0.9.4+r520" },
+      "varianten": { "s": "1:0.9.4+r520", "m": "1:0.9.4+r523" },
       "titel": "Version 0.9.4",
       "aenderungen": [
         "Sicherungen auf den USB-Stick gelten bei einem Schreib- oder Prüffehler nicht mehr als erfolgreich; ältere Stände bleiben dann erhalten.",
@@ -62,7 +62,14 @@
         "evcc erscheint im VOLTBRIDGE-Look (Schrift, Farben, Logo), wirksam nach dem nächsten Neustart des Geräts.",
         "Die Geräteseite ist aufgeräumt: Erklärungen stehen hinter einem „i“, die Seiten sind kürzer, „Geräte im Kundennetz“ hat einen eigenen Menüpunkt, und es gibt den Download „Alles für den Support“.",
         "Geräte im Kundennetz lassen sich auch über UDP einrichten, z. B. eine KNX-Schnittstelle für die ETS.",
-        "Neu: Geräte im Kundennetz suchen – auf Knopfdruck, nur im eigenen Netz, ohne Speicherung."
+        "Neu: Geräte im Kundennetz suchen – auf Knopfdruck, nur im eigenen Netz, ohne Speicherung.",
+        "NODE M: Enthält auch die Änderungen aus 0.9.3: Die Geräteseite zeigt nach einem Update sofort die neue Version, die Seite „Software-Update“ ist aufgeräumt, die Geräteseite spricht vom „Fernzugriff“, der Arbeitsspeicher steht in Prozent, die Anlage hat eigene Felder für Projektnummer, Name, Straße, PLZ und Ort, und im Kundennetz sind bis zu 255 Geräte möglich.",
+        "NODE M: Wurde ein Update hart abgebrochen und startet das Gerät erst nach mehr als 7 Tagen wieder, sperrt es das Update mit Meldung, statt eine alte Sicherung einzuspielen.",
+        "NODE M: Das IBN-Protokoll bricht sauber um. Ohne Projektnummer nennt es die Kennung der Anlage im VOLTBRIDGE Monitor. Die Vorschau zeigt „Vorschau“ auch bei langen Gerätenamen.",
+        "NODE M: Die Übertragung der Messwerte an den VOLTBRIDGE Monitor (Instanz „VB Influx Export“) ist ab Werk eingerichtet. Ist sie ausgeschaltet, nennt die Inbetriebnahme das „ausgeschaltet“ statt Fehler.",
+        "NODE M: Symcon sendet keine Absturzberichte mehr an externe Dienste.",
+        "NODE M: Beim Einspielen einer Sicherung kommen Symcon-Lizenz und Symcon-Einstellungen zuverlässig zurück. Fehlen sie beim Sichern, warnt das Gerät.",
+        "NODE M: Nach einem Update der Symcon-Module prüft das Gerät, ob sie laufen, und nimmt das Update sonst zurück."
       ],
       "handlung": "Bitte über „Jetzt nach Updates suchen“ installieren. Das Gerät startet dabei kurz neu; die Einstellungen bleiben erhalten."
     },
