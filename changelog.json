@@ -37,6 +37,26 @@
   "versionen": [
     {
       "datum": "2026-12-30",
+      "varianten": { "m": "1:0.9.6+r529" },
+      "titel": "Version 0.9.6 für NODE M",
+      "aenderungen": [
+        "Die Gerätesuche nennt bei gängigen Fabrikaten den Hersteller. Geräte mit wechselnder Adresse, etwa Handys, sind als „private MAC“ gekennzeichnet.",
+        "Die Gerätesuche ist schneller fertig und zeigt auch Namen mit Unterstrich an.",
+        "Die Größe der Sicherung steht überall gleich in kB oder MB.",
+        "Lange Texte enden nicht mehr mitten im Wort.",
+        "Schlägt ein Update fehl, entfernt das Gerät auch neu hinzugekommene Bestandteile wieder.",
+        "Symcon öffnet sich über den Fernzugriff auch mit eingetragener Lizenz. Ist ein Fernzugriffspasswort gesetzt, wird es verlangt.",
+        "Die Symcon-Bibliothek „VOLTBRIDGE Module“ (0.128.1) kommt mit dem Update. Eine von Hand installierte Fassung wird gesichert und abgelöst.",
+        "Wird eine VOLTBRIDGE-Bibliothek in Symcon gelöscht, meldet das die Geräteseite. Nach einem Neustart von Symcon ist sie wieder da.",
+        "Wallboxen im Kundennetz erreichen Symcon über OCPP (Port 8887).",
+        "Die Karte „Anwendung“ und die Inbetriebnahme zeigen den Stand kurz, Erklärungen stehen unter „Hinweise“.",
+        "Der Hinweis auf eine fehlende Lizenz erscheint nur, solange keine eingetragen ist.",
+        "Das IBN-Protokoll nennt Datum und Alter der Netzwerkprüfung."
+      ],
+      "handlung": "Bitte über „Jetzt nach Updates suchen“ installieren. Das Gerät startet dabei kurz neu; die Einstellungen bleiben erhalten. Danach bitte noch einmal nach Updates suchen: Die Bibliothek „VOLTBRIDGE Module“ kommt erst im zweiten Durchgang."
+    },
+    {
+      "datum": "2026-12-30",
       "varianten": { "s": "1:0.9.6+r527" },
       "titel": "Version 0.9.6",
       "aenderungen": [

@@ -1,16 +1,16 @@
 {
   "schema": "voltbridge-update-manifest/1",
-  "id": "node-m-1-0-9-5-r526",
+  "id": "node-m-1-0-9-6-r529",
   "variant": "m",
   "ring": 0,
-  "created": "2026-12-28T21:25:27Z",
+  "created": "2026-12-30T15:29:45Z",
   "components": [
     {
       "type": "apt",
       "package": "voltbridge-node",
-      "version": "1:0.9.5+r526",
-      "file": "voltbridge-node_0.9.5+r526_arm64.deb",
-      "sha256": "54a24ab5e732e4ed7d40b85c00aac5e1d3e685f0dc4165c9a3044519a1ab2a1b"
+      "version": "1:0.9.6+r529",
+      "file": "voltbridge-node_0.9.6+r529_arm64.deb",
+      "sha256": "b95572c68ec4c09ad9c30083003c72f6588fb757593d28cc6f84799ad8ab5648"
     },
     {
       "type": "apt",
@@ -18,6 +18,13 @@
       "version": "0.2.0+b1",
       "file": "voltbridge-symcon-module_0.2.0+b1_all.deb",
       "sha256": "cee0ccabcb54d4ff875f19fe49fae4a6965120f9dd425f33c00f6060bf1cc197"
+    },
+    {
+      "type": "apt",
+      "package": "voltbridge-m-module",
+      "version": "0.128.1+b263",
+      "file": "voltbridge-m-module_0.128.1+b263_all.deb",
+      "sha256": "89d2cdbcd6dac2f6b6efc0f4bf2f401fc2171925a609b100f5ae5b01175f9f35"
     }
   ]
 }
