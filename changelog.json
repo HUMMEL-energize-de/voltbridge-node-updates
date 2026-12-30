@@ -1,6 +1,6 @@
 {
   "schema": "voltbridge-changelog/1",
-  "stand": "2026-12-28",
+  "stand": "2026-12-30",
   "evcc": {
     "erklaerung": "VOLTBRIDGE NODE S nutzt evcc für das Laden und das Energiemanagement. Wir geben jede evcc-Version erst nach eigener Prüfung frei; das Gerät installiert nur freigegebene Versionen.",
     "freigegeben": [
@@ -35,6 +35,19 @@
     ]
   },
   "versionen": [
+    {
+      "datum": "2026-12-30",
+      "varianten": { "s": "1:0.9.6+r527" },
+      "titel": "Version 0.9.6",
+      "aenderungen": [
+        "Die Gerätesuche nennt bei gängigen Fabrikaten den Hersteller. Geräte mit wechselnder Adresse, etwa Handys, sind als „private MAC“ gekennzeichnet.",
+        "Die Gerätesuche ist schneller fertig und zeigt auch Namen mit Unterstrich an.",
+        "Die Größe der Sicherung steht überall gleich in kB oder MB.",
+        "Lange Texte enden nicht mehr mitten im Wort.",
+        "Schlägt ein Update fehl, entfernt das Gerät auch neu hinzugekommene Bestandteile wieder."
+      ],
+      "handlung": "Bitte über „Jetzt nach Updates suchen“ installieren. Das Gerät startet dabei kurz neu; die Einstellungen bleiben erhalten."
+    },
     {
       "datum": "2026-12-28",
       "varianten": { "s": "1:0.9.5+r524", "m": "1:0.9.5+r526" },
