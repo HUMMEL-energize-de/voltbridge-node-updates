@@ -37,6 +37,21 @@
   "versionen": [
     {
       "datum": "2026-12-31",
+      "varianten": { "m": "1:0.9.7+r533" },
+      "titel": "Version 0.9.7 für NODE M",
+      "aenderungen": [
+        "Geräte im Kundennetz: Antwortet unter einer Adresse ein anderes Gerät, zum Beispiel nach einem Routerwechsel, steht das direkt am Eintrag. Nach der Suche lässt sich die neue Adresse mit einem Klick übernehmen.",
+        "Die Liste der Geräte im Kundennetz lässt sich als Text kopieren.",
+        "Die Überwachung bei VOLTBRIDGE zeigt die Meldungen, die auf der Geräteseite gerade offen sind. Behobene verschwinden dort wieder.",
+        "Die Kopfzeile der Geräteseite ist niedriger, Karten stehen auf gleicher Höhe.",
+        "Der Hinweis auf einen Neustart erscheint nur, solange er aussteht.",
+        "Der Fernzugriff ist am Gerät zusätzlich abgesichert: Erreichbar sind nur die dafür vorgesehenen Zugänge.",
+        "KNX über USB: Eine USB-KNX-Schnittstelle am Gerät lässt sich mit IP-Symcon nutzen. Einrichten unter Einstellungen › Verbindung › KNX."
+      ],
+      "handlung": "Bitte über „Jetzt nach Updates suchen“ installieren. Die Einstellungen bleiben erhalten. Steht danach ein Hinweis auf einen Neustart, bitte das Gerät neu starten."
+    },
+    {
+      "datum": "2026-12-31",
       "varianten": { "s": "1:0.9.7+r531" },
       "titel": "Version 0.9.7",
       "aenderungen": [
